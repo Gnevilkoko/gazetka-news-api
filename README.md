@@ -54,6 +54,10 @@ Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel
 
 [telegram-news-autopost-bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) — a template repo: fork it, add two secrets, and GitHub Actions posts fresh news to your channel every 30 minutes. Free.
 
+## Free headlines site, RSS and widget
+
+[CIS news today](https://gnevilkoko.github.io/cis-news-today/) — top 40 headlines per country, updated hourly. Free RSS (`/kz.xml`) and JSON (`/kz.json`) per country, plus a one-line [website widget](https://gnevilkoko.github.io/cis-news-today/widget.html).
+
 ## Sources
 
 The full list of 880+ covered outlets with their RSS feeds and sitemaps is open: [awesome-cis-news-sources](https://github.com/Gnevilkoko/awesome-cis-news-sources).
