@@ -95,6 +95,11 @@ Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webho
 - [Новости Беларуси через API: 49 СМИ](https://telegra.ph/Novosti-Belarusi-cherez-API-49-SMI-v-odnom-JSON-12-14)
 - [Новости Кыргызстана через API: 46 СМИ](https://telegra.ph/Novosti-Kyrgyzstana-cherez-API-46-SMI-v-odnom-JSON-12-14)
 - [Новости регионов России через API: 64 региона](https://telegra.ph/Novosti-regionov-Rossii-cherez-API-64-regiona-168-regionalnyh-SMI-12-14)
+- [Новости Армении через API: 49 СМИ](https://telegra.ph/Novosti-Armenii-cherez-API-49-SMI-v-odnom-JSON-12-14)
+- [Новости Грузии через API: 68 СМИ](https://telegra.ph/Novosti-Gruzii-cherez-API-68-SMI-v-odnom-JSON-12-14)
+- [Новости Молдовы через API: 50 СМИ](https://telegra.ph/Novosti-Moldovy-cherez-API-50-SMI-v-odnom-JSON-12-14)
+- [Новости Таджикистана через API: 58 СМИ](https://telegra.ph/Novosti-Tadzhikistana-cherez-API-58-SMI-v-odnom-JSON-12-14)
+- [Новости Азербайджана через API: 50 СМИ](https://telegra.ph/Novosti-Azerbajdzhana-cherez-API-50-SMI-v-odnom-JSON-12-14)
 
 ## Privacy & support
 
