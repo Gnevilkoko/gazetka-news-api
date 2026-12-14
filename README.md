@@ -56,7 +56,7 @@ Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel
 
 Same for Discord and Slack: [discord-slack-news-bot](https://github.com/Gnevilkoko/discord-slack-news-bot).
 
-No-code: [n8n workflow](https://github.com/Gnevilkoko/n8n-news-workflow), [Google Sheets monitoring](https://github.com/Gnevilkoko/news-monitoring-google-sheets). Snippets: [cis-news-api-examples](https://github.com/Gnevilkoko/cis-news-api-examples).
+No-code: [n8n workflow](https://github.com/Gnevilkoko/n8n-news-workflow), [Google Sheets monitoring](https://github.com/Gnevilkoko/news-monitoring-google-sheets). Snippets: [cis-news-api-examples](https://github.com/Gnevilkoko/cis-news-api-examples). Plugins: [Home Assistant](https://github.com/Gnevilkoko/home-assistant-local-news), [WordPress](https://github.com/Gnevilkoko/wordpress-cis-news-widget). Free [regional RSS](https://gnevilkoko.github.io/cis-news-today/regions.html).
 
 ## Free headlines site, RSS and widget
 
