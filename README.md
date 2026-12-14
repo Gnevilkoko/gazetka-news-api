@@ -80,6 +80,12 @@ Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webho
 
 Ключ на сутки бесплатно: https://news.scan-dish.tech
 
+Руководства:
+- [Новости Казахстана, Узбекистана и СНГ через API за 5 минут](https://telegra.ph/Novosti-Kazahstana-Uzbekistana-i-vsego-SNG-cherez-API-bez-parserov-za-5-minut-12-14)
+- [Telegram-бот с новостями своего региона за 30 строк Python](https://telegra.ph/Telegram-bot-s-novostyami-svoego-regiona-za-30-strok-Python-12-14)
+- [Ежедневный дайджест новостей в n8n без кода](https://telegra.ph/Ezhednevnyj-dajdzhest-novostej-v-n8n-pochta-ili-Telegram-bez-koda-12-14)
+- [Свежие новости СНГ для Claude и Cursor через MCP](https://telegra.ph/Svezhie-novosti-SNG-dlya-Claude-Cursor-i-drugih-II-agentov-cherez-MCP-12-14)
+
 ## Privacy & support
 
 - Privacy policy: https://news.scan-dish.tech/en/privacy
