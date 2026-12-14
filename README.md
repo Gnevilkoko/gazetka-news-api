@@ -50,6 +50,10 @@ Claude Code: `claude mcp add --transport http gazetka-news https://news.scan-dis
 
 Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel), `daily-digest.json` (morning digest), `webhook-video.json` (webhook → video pipeline).
 
+## Sources
+
+The full list of 880+ covered outlets with their RSS feeds and sitemaps is open: [awesome-cis-news-sources](https://github.com/Gnevilkoko/awesome-cis-news-sources).
+
 ## Pricing
 
 Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webhooks, MCP) · Max $19/mo (200k/day, 90-day history).
