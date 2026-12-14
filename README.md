@@ -1,0 +1,63 @@
+# Gazetka News API
+
+Real-time news API with **story deduplication**, topics, regions and short AI summaries.
+**783 sources · 34k articles/day · 6k stories/day · 15 countries · 61 topics** (RU, UA, BY, KZ, UZ, KG, TJ, AM, GE, AZ, MD, PL, DE, ES, US).
+
+- REST: JSON, NDJSON, RSS
+- **MCP server** (remote, streamable HTTP) for Claude, Cursor, any MCP client
+- Webhooks, saved filters
+- Stories: one event from 40 outlets = one card (e5 embeddings)
+- Ready n8n workflows: Telegram autopost, morning digest, webhook → video
+
+🌐 Site & free key: https://news.scan-dish.tech · 📖 Docs: https://news.scan-dish.tech/docs · OpenAPI: https://news.scan-dish.tech/api/v1/openapi.json
+
+## Quick start
+
+Get a key at https://news.scan-dish.tech (24h trial, 1000 req/day, no card).
+
+```bash
+curl -H "X-Api-Key: nk_YOUR_KEY" \
+  "https://news.scan-dish.tech/api/v1/news?lang=ru&topic=tech&limit=10"
+```
+
+| Endpoint | What |
+|---|---|
+| `GET /news` | articles: `lang, topic, country, region, q, from, to, media, minImportance, dedup, fields, format=json\|ndjson\|rss` |
+| `GET /news/{id}` | one article |
+| `GET /stories?sort=hot` | deduplicated stories |
+| `GET /topics`, `/regions`, `/sources` | dictionaries |
+| `/filters`, `/webhooks` | saved filters & push delivery |
+| `POST /mcp` | MCP server |
+
+More: [examples/](examples/) (curl, Python, Node).
+
+## MCP (Claude Desktop / Cursor / Claude Code)
+
+```json
+{
+  "mcpServers": {
+    "gazetka-news": {
+      "url": "https://news.scan-dish.tech/api/v1/mcp",
+      "headers": { "X-Api-Key": "nk_YOUR_KEY" }
+    }
+  }
+}
+```
+
+Claude Code: `claude mcp add --transport http gazetka-news https://news.scan-dish.tech/api/v1/mcp --header "X-Api-Key: nk_YOUR_KEY"`
+
+## n8n
+
+Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel), `daily-digest.json` (morning digest), `webhook-video.json` (webhook → video pipeline).
+
+## Pricing
+
+Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webhooks, MCP) · Max $19/mo (200k/day, 90-day history).
+
+---
+
+## 🇷🇺 По-русски
+
+**Газетка** — API новостей СНГ и Европы: 783 источника (СМИ, RSS, публичные Telegram-каналы), склейка перепечаток в сюжеты, темы, регионы РФ, краткие пересказы ИИ. JSON / NDJSON / RSS, вебхуки, MCP для Claude и Cursor, готовые шаблоны n8n для автопостинга в Telegram.
+
+Ключ на сутки бесплатно: https://news.scan-dish.tech

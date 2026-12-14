@@ -1,0 +1,102 @@
+{
+ "name": "NewsAPI webhook → video",
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "newsapi",
+    "options": {
+     "rawBody": true
+    }
+   },
+   "name": "NewsAPI webhook",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    0,
+    0
+   ],
+   "webhookId": "newsapi"
+  },
+  {
+   "parameters": {
+    "jsCode": "const crypto=require('crypto');const it=$input.first();const secret=$env.NEWSAPI_WEBHOOK_SECRET;const raw=Buffer.from(it.binary?.data?.data||'', 'base64').toString()||JSON.stringify(it.json.body);const sig='sha256='+crypto.createHmac('sha256',secret).update(raw).digest('hex');if(sig!==it.json.headers['x-newsapi-signature'])throw new Error('bad signature');return (it.json.body.items||[]).map(a=>({json:a}));"
+   },
+   "name": "Verify signature",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    220,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "return $input.all().map(i=>{const a=i.json;return {json:{id:a.id,title:a.headline||a.title,script:`${a.headline||a.title}. ${a.summary||''}`,hashtags:a.hashtags||[],image:a.image||null,source:a.url}};});"
+   },
+   "name": "Video script",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "method": "POST",
+    "url": "={{$env.VIDEO_API_URL || 'https://example.com/render'}}",
+    "sendBody": true,
+    "specifyBody": "json",
+    "jsonBody": "={{JSON.stringify($json)}}",
+    "options": {}
+   },
+   "name": "Send to video renderer",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    660,
+    0
+   ]
+  }
+ ],
+ "connections": {
+  "NewsAPI webhook": {
+   "main": [
+    [
+     {
+      "node": "Verify signature",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Verify signature": {
+   "main": [
+    [
+     {
+      "node": "Video script",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Video script": {
+   "main": [
+    [
+     {
+      "node": "Send to video renderer",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ }
+}

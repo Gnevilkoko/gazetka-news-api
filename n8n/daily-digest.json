@@ -1,0 +1,141 @@
+{
+ "name": "NewsAPI → daily digest",
+ "nodes": [
+  {
+   "parameters": {
+    "rule": {
+     "interval": [
+      {
+       "field": "cronExpression",
+       "expression": "0 9 * * *"
+      }
+     ]
+    }
+   },
+   "name": "Daily 09:00",
+   "type": "n8n-nodes-base.scheduleTrigger",
+   "typeVersion": 1.2,
+   "position": [
+    0,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "url": "https://news.scan-dish.tech/api/v1/stories",
+    "sendHeaders": true,
+    "headerParameters": {
+     "parameters": [
+      {
+       "name": "X-Api-Key",
+       "value": "={{$env.NEWSAPI_KEY || 'PASTE_YOUR_KEY'}}"
+      }
+     ]
+    },
+    "sendQuery": true,
+    "queryParameters": {
+     "parameters": [
+      {
+       "name": "country",
+       "value": "ru"
+      },
+      {
+       "name": "sort",
+       "value": "importance"
+      },
+      {
+       "name": "limit",
+       "value": "10"
+      },
+      {
+       "name": "from",
+       "value": "={{$now.minus({hours:24}).toISO()}}"
+      }
+     ]
+    },
+    "options": {}
+   },
+   "name": "Top stories",
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "position": [
+    220,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "const items=$input.first().json.items||[];const t=items.map((s,i)=>`${i+1}. <b>${s.title}</b> (${s.articlesCount} ист.)\\n${s.summary||''}`).join('\\n\\n');return [{json:{text:'📰 Главное за сутки\\n\\n'+t}}];"
+   },
+   "name": "Build digest",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    440,
+    0
+   ]
+  },
+  {
+   "parameters": {
+    "chatId": "={{$env.TG_CHAT_ID || '@your_channel'}}",
+    "text": "={{$json.text}}",
+    "additionalFields": {
+     "parse_mode": "HTML",
+     "disable_web_page_preview": false
+    }
+   },
+   "name": "Send digest",
+   "type": "n8n-nodes-base.telegram",
+   "typeVersion": 1.2,
+   "position": [
+    660,
+    0
+   ],
+   "credentials": {
+    "telegramApi": {
+     "id": "",
+     "name": "Telegram"
+    }
+   }
+  }
+ ],
+ "connections": {
+  "Daily 09:00": {
+   "main": [
+    [
+     {
+      "node": "Top stories",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Top stories": {
+   "main": [
+    [
+     {
+      "node": "Build digest",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Build digest": {
+   "main": [
+    [
+     {
+      "node": "Send digest",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {},
+ "meta": {
+  "templateCredsSetupCompleted": false
+ }
+}

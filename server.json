@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.Gnevilkoko/gazetka-news",
+  "title": "Gazetka News",
+  "description": "Real-time news from 783 sources: search, deduplicated stories, topics, regions, AI summaries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://news.scan-dish.tech",
+  "repository": { "url": "https://github.com/Gnevilkoko/gazetka-news-api", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://news.scan-dish.tech/api/v1/mcp",
+      "headers": [
+        { "name": "X-Api-Key", "description": "API key from https://news.scan-dish.tech", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}
