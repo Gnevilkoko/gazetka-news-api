@@ -48,6 +48,10 @@ Claude Code: `claude mcp add --transport http gazetka-news https://news.scan-dis
 
 Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=gazetka-news&config=%7B%22url%22%3A%22https%3A%2F%2Fnews.scan-dish.tech%2Fapi%2Fv1%2Fmcp%22%2C%22headers%22%3A%7B%22X-Api-Key%22%3A%22%24%7BGAZETKA_API_KEY%7D%22%7D%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) (set `GAZETKA_API_KEY` to your free key from [news.scan-dish.tech](https://news.scan-dish.tech/en/))
 
+## AI agents (LangChain, CrewAI, OpenAI tools)
+
+[gazetka-tools](https://github.com/Gnevilkoko/gazetka-tools) — `search_news` and `top_stories` as ready tools for LangChain/LangGraph, CrewAI and OpenAI function calling. Zero deps.
+
 ## n8n
 
 Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel), `daily-digest.json` (morning digest), `webhook-video.json` (webhook → video pipeline).
