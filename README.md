@@ -90,6 +90,11 @@ Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webho
 - [Мониторинг упоминаний бренда в СМИ СНГ](https://telegra.ph/Monitoring-upominanij-brenda-v-SMI-SNG-besplatnyj-analog-Medialogii-za-vecher-12-14)
 - [Виджет свежих новостей региона на сайт](https://telegra.ph/Vidzhet-svezhih-novostej-regiona-na-sajt-20-strok-JavaScript-12-14)
 - [Датасет новостей СНГ для NLP и ML в NDJSON](https://telegra.ph/Dataset-novostej-SNG-dlya-NLP-i-ML-vygruzka-v-NDJSON-12-14)
+- [Новости Казахстана через API: 52 СМИ](https://telegra.ph/Novosti-Kazahstana-cherez-API-52-SMI-v-odnom-JSON-12-14)
+- [Новости Узбекистана через API: 60 СМИ](https://telegra.ph/Novosti-Uzbekistana-cherez-API-60-SMI-v-odnom-JSON-12-14)
+- [Новости Беларуси через API: 49 СМИ](https://telegra.ph/Novosti-Belarusi-cherez-API-49-SMI-v-odnom-JSON-12-14)
+- [Новости Кыргызстана через API: 46 СМИ](https://telegra.ph/Novosti-Kyrgyzstana-cherez-API-46-SMI-v-odnom-JSON-12-14)
+- [Новости регионов России через API: 64 региона](https://telegra.ph/Novosti-regionov-Rossii-cherez-API-64-regiona-168-regionalnyh-SMI-12-14)
 
 ## Privacy & support
 
