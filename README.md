@@ -68,6 +68,7 @@ No-code: [n8n workflow](https://github.com/Gnevilkoko/n8n-news-workflow), [Googl
 
 The full list of 880+ covered outlets with their RSS feeds and sitemaps is open: [awesome-cis-news-sources](https://github.com/Gnevilkoko/awesome-cis-news-sources).
 
+Overview article: [A news API for Russia, Kazakhstan, Uzbekistan and the CIS](https://telegra.ph/A-news-API-for-Russia-Kazakhstan-Uzbekistan-and-the-CIS-783-sources-JSONRSSMCP-12-14) 
 ## Pricing
 
 Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webhooks, MCP) · Max $19/mo (200k/day, 90-day history).
