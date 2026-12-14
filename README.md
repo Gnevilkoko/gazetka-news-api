@@ -70,6 +70,10 @@ The full list of 880+ covered outlets with their RSS feeds and sitemaps is open:
 
 Overview article: [A news API for Russia, Kazakhstan, Uzbekistan and the CIS](https://telegra.ph/A-news-API-for-Russia-Kazakhstan-Uzbekistan-and-the-CIS-783-sources-JSONRSSMCP-12-14) 
 
+## Country guides
+
+[Kazakhstan](https://telegra.ph/Kazakhstan-News-API-52-local-outlets-in-one-JSON-feed-12-14) · [Uzbekistan](https://telegra.ph/Uzbekistan-News-API-60-local-outlets-in-one-JSON-feed-12-14) · [Belarus](https://telegra.ph/Belarus-News-API-49-local-outlets-in-one-JSON-feed-12-14) · [Kyrgyzstan](https://telegra.ph/Kyrgyzstan-News-API-46-local-outlets-in-one-JSON-feed-12-14) · [Armenia](https://telegra.ph/Armenia-News-API-49-local-outlets-in-one-JSON-feed-12-14) · [Georgia](https://telegra.ph/Georgia-News-API-68-local-outlets-in-one-JSON-feed-12-14) · [Moldova](https://telegra.ph/Moldova-News-API-50-local-outlets-in-one-JSON-feed-12-14) · [Tajikistan](https://telegra.ph/Tajikistan-News-API-58-local-outlets-in-one-JSON-feed-12-14) · [Azerbaijan](https://telegra.ph/Azerbaijan-News-API-50-local-outlets-in-one-JSON-feed-12-14)
+
 ## Pricing
 
 Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webhooks, MCP) · Max $19/mo (200k/day, 90-day history).
