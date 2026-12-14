@@ -50,6 +50,10 @@ Claude Code: `claude mcp add --transport http gazetka-news https://news.scan-dis
 
 Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel), `daily-digest.json` (morning digest), `webhook-video.json` (webhook → video pipeline).
 
+## Telegram bot without a server
+
+[telegram-news-autopost-bot](https://github.com/Gnevilkoko/telegram-news-autopost-bot) — a template repo: fork it, add two secrets, and GitHub Actions posts fresh news to your channel every 30 minutes. Free.
+
 ## Sources
 
 The full list of 880+ covered outlets with their RSS feeds and sitemaps is open: [awesome-cis-news-sources](https://github.com/Gnevilkoko/awesome-cis-news-sources).
