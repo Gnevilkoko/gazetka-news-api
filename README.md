@@ -46,6 +46,8 @@ More: [examples/](examples/) (curl, Python, Node).
 
 Claude Code: `claude mcp add --transport http gazetka-news https://news.scan-dish.tech/api/v1/mcp --header "X-Api-Key: nk_YOUR_KEY"`
 
+Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=gazetka-news&config=%7B%22url%22%3A%22https%3A%2F%2Fnews.scan-dish.tech%2Fapi%2Fv1%2Fmcp%22%2C%22headers%22%3A%7B%22X-Api-Key%22%3A%22%24%7BGAZETKA_API_KEY%7D%22%7D%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) (set `GAZETKA_API_KEY` to your free key from [news.scan-dish.tech](https://news.scan-dish.tech/en/))
+
 ## n8n
 
 Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel), `daily-digest.json` (morning digest), `webhook-video.json` (webhook → video pipeline).
@@ -77,3 +79,8 @@ Trial 24h free · Start $5/mo (5k req/day) · Pro $15/mo (30k/day, search, webho
 **Газетка** — API новостей СНГ и Европы: 783 источника (СМИ, RSS, публичные Telegram-каналы), склейка перепечаток в сюжеты, темы, регионы РФ, краткие пересказы ИИ. JSON / NDJSON / RSS, вебхуки, MCP для Claude и Cursor, готовые шаблоны n8n для автопостинга в Telegram.
 
 Ключ на сутки бесплатно: https://news.scan-dish.tech
+
+## Privacy & support
+
+- Privacy policy: https://news.scan-dish.tech/en/privacy
+- Support: gazetka.support@gmail.com · [GitHub issues](https://github.com/Gnevilkoko/gazetka-news-api/issues)
