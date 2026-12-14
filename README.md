@@ -52,6 +52,10 @@ Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev
 
 [gazetka-tools](https://github.com/Gnevilkoko/gazetka-tools) — `search_news` and `top_stories` as ready tools for LangChain/LangGraph, CrewAI and OpenAI function calling. Zero deps.
 
+## GitHub Action
+
+[news-digest-action](https://github.com/Gnevilkoko/news-digest-action) — daily news digest as an issue, README block or Telegram post, straight from your workflows.
+
 ## n8n
 
 Import any JSON from [n8n/](n8n/): `tg-autopost.json` (news → Telegram channel), `daily-digest.json` (morning digest), `webhook-video.json` (webhook → video pipeline).
